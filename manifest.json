@@ -1,0 +1,18 @@
+{
+  "name": "Salora",
+  "short_name": "Salora",
+  "description": "Счётчик калорий и БЖУ по фото",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#111311",
+  "theme_color": "#111311",
+  "icons": [
+    {
+      "src": "./icon.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
